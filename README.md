@@ -1,11 +1,13 @@
 # The Magus Circle - Мод-меню в стиле гримуара и таблица Cheat Engine (v1.0)
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/the-magus-circle/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)**
+
 Мод-меню в виде раскрытого двухстраничного гримуара на русском и таблица Cheat Engine для **The Magus Circle** (сборка `26344172`, Windows, Steam Deck и macOS).
 
 ## Скачать
 - **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/the-magus-circle-mod-ru/releases/download/v1.0.0/TheMagusCircle-Full-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/the-magus-circle-mod-ru/releases)
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)**
-- **Ранний доступ и заказ своей игры:** новинки на 7 дней раньше от `120 ₽`, своя игра в очередь - `350 ₽`, разбор вне очереди - `750 ₽` на [Boosty](https://boosty.to/cd_tixo)
+- **Ранний доступ и заказ своей игры:** инди-новинки на 14 дней раньше от `120 ₽` (вместо `150 ₽`), тяжёлые флагманы на 30 дней раньше и своя игра в план - `290 ₽` на [Boosty](https://boosty.to/cd_tixo)
 
 ![The Magus Circle - Обложка](docs/screenshots/cover_wide.png)
 
