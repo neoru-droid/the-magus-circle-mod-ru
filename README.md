@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/the-magus-circle/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)
+
+# The Magus Circle - Mod Menu & Cheat Engine Table (.CT)
+
+Two-page grimoire mod menu (8 options) and Cheat Engine .CT table v1.0, plus 6,706-line Russian localization for spells, 111 relics, and 68 achievements.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- 6,706 Russian localization lines, custom Cyrillic pixel fonts, and all 68 achievements
+- Two-page grimoire mod menu with 8 options (god mode, mana, one-hit kill, anima, magnet) and .CT table v1.0
+- Windows installer plus native setup scripts for Steam Deck and macOS
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [TheMagusCircle-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/5940b297cee5d48c0f4c28561371b0d7a3c5425f1375fb3b9a337ff87aa619cd) · [TheMagusCircle-Full-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/cda2614f679d8e7c5face2894951c067f18be9bfed7e997e1c7a6340036324aa) · [TheMagusCircle-Trainer-RU-v1.0.zip - 0/67](https://www.virustotal.com/gui/file/3e51d9ebeff74da2ff4c3951e719b25e753df9906430387bd29909cd04041388)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/the-magus-circle/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # The Magus Circle - Мод-меню в стиле гримуара и таблица Cheat Engine (v1.0)
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/the-magus-circle/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)**
