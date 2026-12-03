@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `TheMagusCircle-Trainer.bat` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [TheMagusCircle-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/5940b297cee5d48c0f4c28561371b0d7a3c5425f1375fb3b9a337ff87aa619cd) · [TheMagusCircle-Full-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/cda2614f679d8e7c5face2894951c067f18be9bfed7e997e1c7a6340036324aa) · [TheMagusCircle-Trainer-RU-v1.0.zip - 0/67](https://www.virustotal.com/gui/file/3e51d9ebeff74da2ff4c3951e719b25e753df9906430387bd29909cd04041388)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/the-magus-circle/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -62,7 +62,7 @@ VirusTotal: [TheMagusCircle-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/f
 
 ## Установка
 
-1. **Windows:** закройте игру, распакуйте архив и запустите `TheMagusCircle-Trainer-Setup.exe` -> «Установить мод-меню».
+1. **Windows:** закройте игру, распакуйте архив и запустите `TheMagusCircle-Trainer.bat (0 .exe)` -> «Установить мод-меню».
 2. **Steam Deck / Linux:** выполните `sh install-steamdeck.sh` (в параметрах запуска Steam укажите `WINEDLLOVERRIDES="version=n,b" %command%`).
 3. **macOS:** запустите `install-macos.command`.
 4. **Откат:** нажмите «Удалить мод-меню» в установщике (или флаг `--uninstall`).
