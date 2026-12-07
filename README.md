@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/the-magus-circle/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/the-magus-circle/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)
 
 # The Magus Circle - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [TheMagusCircle-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/f
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # The Magus Circle - Мод-меню в стиле гримуара и таблица Cheat Engine (v1.0)
 
@@ -41,7 +41,7 @@ VirusTotal: [TheMagusCircle-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/f
 ## Скачать
 - **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/the-magus-circle-mod-ru/releases/download/v1.0.0/TheMagusCircle-Full-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/the-magus-circle-mod-ru/releases)
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)**
-- **Ранний доступ и заказ своей игры:** инди-новинки на 14 дней раньше от `120 ₽` (вместо `150 ₽`), тяжёлые флагманы на 30 дней раньше и своя игра в план - `290 ₽` на [Boosty](https://boosty.to/cd_tixo)
+- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
 
 ![The Magus Circle - Обложка](docs/screenshots/cover_wide.png)
 
