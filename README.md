@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/the-magus-circle/)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.com/games/the-magus-circle/)
 
 # The Magus Circle - Mod Menu & Cheat Engine Table (.CT)
 
 Two-page grimoire mod menu (8 options) and Cheat Engine .CT table v1.0, plus 6,706-line Russian localization for spells, 111 relics, and 68 achievements.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/the-magus-circle/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/the-magus-circle/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/the-magus-circle-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)
 
@@ -26,9 +26,9 @@ VirusTotal: [TheMagusCircle-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/f
 
 ## Links
 
-- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/the-magus-circle/)
+- [Showcase (demo & screenshots)](https://neoru-droid.com/games/the-magus-circle/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -39,13 +39,13 @@ VirusTotal: [TheMagusCircle-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/f
 
 Мод-меню в виде раскрытого двухстраничного гримуара на русском и таблица Cheat Engine для **The Magus Circle** (сборка `26344172`, Windows, Steam Deck и macOS).
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/the-magus-circle/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/the-magus-circle/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/the-magus-circle-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/the-magus-circle/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/the-magus-circle/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/the-magus-circle-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -73,6 +73,6 @@ VirusTotal: [TheMagusCircle-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/f
 3. **macOS:** запустите `install-macos.command`.
 4. **Откат:** нажмите «Удалить мод-меню» в установщике (или флаг `--uninstall`).
 
-Все проекты автора: [сайт каталога](https://neoru-droid.github.io/) · [каталог на Boosty](https://boosty.to/cd_tixo) · [Telegram](https://t.me/neoru_droid) · [профиль на GitHub](https://github.com/neoru-droid)
+Все проекты автора: [сайт каталога](https://neoru-droid.com/) · [каталог на Boosty](https://boosty.to/cd_tixo) · [Telegram](https://t.me/neoru_droid) · [профиль на GitHub](https://github.com/neoru-droid)
 
 Лицензия: [MIT](LICENSE)
